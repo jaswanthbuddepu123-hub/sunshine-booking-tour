@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #ff7043;
+  --primary-light: #ff8a65;
+  --primary-pale: #fff3e0;
+  --secondary: #4db6ac;
+  --secondary-light: #80cbc4;
+  --accent-yellow: #ffca28;
+  --accent-pink: #f48fb1;
+  --accent-purple: #ce93d8;
+  --text-dark: #2d2d2d;
+  --text-mid: #555;
+  --text-light: #888;
+  --bg: #fffdf9;
+  --bg-card: #ffffff;
+  --border: #e8e0d8;
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.07);
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --font-heading: "Nunito", sans-serif;
+  --font-body: "Quicksand", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+input,
+select,
+textarea {
+  font-family: var(--font-body);
+}
+
+img {
+  max-width: 100%;
+}

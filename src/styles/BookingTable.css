@@ -1,0 +1,110 @@
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow-soft);
+}
+
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 0.9rem;
+}
+
+.bookings-table thead {
+  background: var(--primary-pale);
+}
+
+.bookings-table th {
+  padding: 14px 16px;
+  text-align: left;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--primary);
+  white-space: nowrap;
+  border-bottom: 2px solid var(--border);
+}
+
+.bookings-table td {
+  padding: 14px 16px;
+  color: var(--text-dark);
+  border-bottom: 1px solid #f0ece4;
+  vertical-align: middle;
+}
+
+.bookings-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.bookings-table tbody tr:hover {
+  background: #fafaf8;
+}
+
+.row-num {
+  color: var(--text-light);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.parent-name {
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.slot-badge {
+  background: var(--secondary-light);
+  color: #004d40;
+  padding: 4px 10px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.booked-at {
+  color: var(--text-light);
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.delete-btn {
+  background: #fff0f0;
+  color: #c62828;
+  border: 1.5px solid #ffcdd2;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  white-space: nowrap;
+}
+
+.delete-btn:hover {
+  background: #ffebee;
+  border-color: #ef9a9a;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 24px;
+  background: white;
+  border-radius: var(--radius);
+  border: 1.5px dashed var(--border);
+}
+
+.empty-state span {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.empty-state p {
+  color: var(--text-light);
+  font-size: 1rem;
+  font-weight: 600;
+}
